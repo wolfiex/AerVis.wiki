@@ -2,6 +2,7 @@
 There are several methods to install the AerVis Package. These are outlined below. 
 
 ## Complete install
+For the user who does not intend to edit the package. 
 ### anaconda package - when this is finished. 
 `NOT YET WORKING conda install aervis -c wolfiex` 
 ### setuptools
