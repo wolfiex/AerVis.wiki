@@ -9,7 +9,7 @@ There are several methods to install the AerVis Package. These are outlined belo
 ### pip
 `pip install .`
 
-## Developer Mode **recommended**
+## Developer Mode **!!recommended!!**
 This creates a symbolically linked python library, where any changes to the install repository are consequently propagated to python. This type of install can be done as follows:
 
 ### setuptools
