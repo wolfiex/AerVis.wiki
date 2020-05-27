@@ -1,4 +1,3 @@
-# Install
 There are several methods to install the AerVis Package. These are outlined below. 
 
 ## Complete install
