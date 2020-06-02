@@ -1,3 +1,20 @@
+# Desktop Profiling test
+4 cores 2014 mac
+
+## Reading time 4 months .pp 2GB total
+```
+---- Reading data for bk417a ----
+ 2.60 minutes: 5 files 177 cubes
+```
+## Write and process
+```
+2.4GB  3.67 minutes - written to /Users/wolfiex/UKCA_postproc/data/bk417a.nc
+```
+
+
+
+
+
 ## Loading NC file
 loading entire file into memory (lazy=False) or lazy loading. 
 
