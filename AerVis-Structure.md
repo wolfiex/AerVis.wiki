@@ -11,7 +11,6 @@ If a NetCDF of already exists this is opened without needing to run the L0 scrip
 ```python
 
 import aervis
-
 aervis.AerData('bk2783jk')
 ```
 
@@ -19,7 +18,7 @@ aervis.AerData('bk2783jk')
 
 ## L1 - calculate useful metrics
 ```python 
-d = Aervis('bk2783jk') # load dataset
+d = AerData('bk2783jk') # load dataset
 d.getL1(override=True) # run the L1 code
 ```
 
