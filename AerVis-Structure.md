@@ -4,7 +4,7 @@
 
 
 ## L0 - Concat different timesteps and generate a NETcdf file
-This generates an [AerData](https://wolfiex.github.io/AerVis/Documentation/AerVis/datasetclass.html) class which converts all matched iris files within a simulation into a NetCDF class of the same name. Combination of 4 monthly UM files with 270ish variable totalling ~2GB takes about 15 minutes to complete. 
+This generates an [AerData](https://wolfiex.github.io/AerVis/Documentation/AerVis/datasetclass.html) class which converts all matched iris files within a simulation into a NetCDF class of the same name. Combination of 4 monthly UM files with 270ish variable totalling ~2GB takes between 5 and 15 minutes to complete on a desktop.  
 
 If a NetCDF of already exists this is opened without needing to run the L0 script again. 
 
@@ -18,6 +18,9 @@ aervis.AerData('bk2783jk')
 
 
 ## L1 - calculate useful metrics
+
+Wiki: https://github.com/wolfiex/AerVis/wiki/L1-Processing
+
 ## L2 - Plotting prep and presentation 
 ### colourmaps
 ### opearation functions
