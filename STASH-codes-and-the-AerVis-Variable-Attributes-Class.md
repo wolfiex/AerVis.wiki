@@ -35,3 +35,36 @@ var_ref.save(stashname+'.dl')
 
 
 ```
+
+
+## Check the reference of a VariableReference item
+
+You can use the built in `.get` function to extract information using the stash key or short name of a variable. 
+
+
+```python 
+
+In [23]: self.vr.get('m01s00i408')                                              
+Out[23]: 
+{'stash_code': 'm01s00i408',
+ 'name': 'PRESSURE_AT_THETA_LEVELS_AFTER_TS',
+ 'short_name': '',
+ 'long_name': '',
+ 'units': '',
+ 'description': ''}
+
+
+In [24]: self.vr.get('PRESSURE_AT_THETA_LEVELS_AFTER_TS')                       
+Out[24]: 
+{'stash_code': 'm01s00i408',
+ 'name': 'PRESSURE_AT_THETA_LEVELS_AFTER_TS',
+ 'short_name': '',
+ 'long_name': '',
+ 'units': '',
+ 'description': ''}
+
+```
+
+
+
+
