@@ -14,16 +14,16 @@ d.getL1(override=True) # run the L1 code
 
 Custom functions can be created to generate additional features to the ones already defined. The general format, and procedure for the L1 code is defined below:
 
-#### First we create a new (empty) xarray dataset
+#### 1. First we create a new (empty) xarray dataset
 ```python 
 import xarray
 dataset = xarray.Dataset()
 ```
 
-#### Append required attribute, coordinate and variable data
+#### 2. Append required attribute, coordinate and variable data
 ``` <do stuff here>```
 
-#### Add new dataset to existing file
+#### 3. Add new dataset to existing file
 ```python 
 d.to_netcdf(d.nc_loc,mode='a',format='NETCDF4',compute=True)
 ```
