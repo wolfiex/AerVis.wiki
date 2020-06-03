@@ -18,6 +18,10 @@ aervis.AerData('bk2783jk')
 
 
 ## L1 - calculate useful metrics
+```python 
+d = Aervis('bk2783jk') # load dataset
+d.getL1(override=True) # run the L1 code
+```
 
 Wiki: https://github.com/wolfiex/AerVis/wiki/L1-Processing
 
