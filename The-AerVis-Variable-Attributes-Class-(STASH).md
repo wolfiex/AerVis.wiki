@@ -34,7 +34,7 @@ var_ref.save(stashname+'.dl')
 ```
 
 
-## Loading Variable References from a AerData file/class
+# Loading Variable References from a AerData file/class
 First we load the netCDF data file
 ```python
 import aervis
