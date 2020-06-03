@@ -35,17 +35,17 @@ var_ref.save(stashname+'.dl')
 
 
 ## Loading Variable References from a AerData file/class
-First we load the file
-``` 
+First we load the netCDF data file
+```python
 import aervis
 d = aervis.AerData('<fileidentifier>')
 ```
 Then we compute/load the variable reference class
-```
+```python
 d.vd()
 ```
 Finally we can acess this as before 
-```
+```python
 var_ref = d.vr
 ```
 ## Check the reference of a VariableReference item
