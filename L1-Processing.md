@@ -29,7 +29,7 @@ d.to_netcdf(d.nc_loc,mode='a',format='NETCDF4',compute=True)
 ```
 
 
-## Alternatively method of adding data without processing 
+## Alternatively method of adding data (pre-processed)
 It is also possible to add data to the netCDF file by using the `update` function of the AerData class. This is described under update ([HERE](https://wolfiex.github.io/AerVis/Documentation/AerVis/datasetclass.html)).
 
 Wiki Demo: 
