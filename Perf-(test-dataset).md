@@ -8,8 +8,11 @@
 ```
 ## Write and process
 ```
-2.4GB  3.67 minutes - written to /Users/wolfiex/UKCA_postproc/data/bk417a.nc
+2.4GB file:  8.23 minutes - written to /Users/wolfiex/UKCA_postproc/data/bk417a.nc
+
+
 ```
+
 
 
 
