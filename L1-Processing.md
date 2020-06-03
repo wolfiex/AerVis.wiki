@@ -5,7 +5,7 @@ The actual functions used can be seen in `run` ([HERE](https://wolfiex.github.io
 ## General usage
 ```python
 
-d = Aervis('datasetname') # load dataset
+d = AerData('datasetname') # load dataset
 d.getL1(override=True) # run the L1 code
 
 ```
