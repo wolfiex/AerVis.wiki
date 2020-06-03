@@ -27,8 +27,7 @@ __FILE_mapping__ = '..'
 __FILE_STASH_From_UMUI__ = '..'
 
 
-stashname = '_'.join([ __FILE_STASHmaster__,__FILE_mapping__,__FILE_STASH_From_UMUI__ ])
-
+stashname = '¬'.join([ __FILE_STASHmaster__,__FILE_mapping__,__FILE_STASH_From_UMUI__ ]).replace('/','~')
 var_ref = aervis.variable_dict.makeVR( stashname )
 var_ref.save(stashname+'.dl')
 
